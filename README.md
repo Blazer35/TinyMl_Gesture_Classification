@@ -6,8 +6,8 @@ This notebook covers the second and third stages of a TinyML pipeline: convertin
 
 | Lab | Topic |
 |-----|-------|
-| Lab 2 | Model quantization (float → int8) using TensorFlow Lite |
-| Lab 3 | Model export to C++ and on-device inference on Arduino |
+| Task 1 | Model quantization (float → int8) using TensorFlow Lite |
+| Task 2 | Model export to C++ and on-device inference on Arduino |
 
 The notebook builds on a gesture classification model trained in Lab 1 with [Edge Impulse](https://edgeimpulse.com/). The target classes are: **idle**, **circle**, **left-right**, and **up-down**.
 
@@ -70,16 +70,6 @@ pip install tensorflow>=2.3 matplotlib seaborn cbor2 scikit-learn pandas numpy
 
 ---
 
-## Usage
-
-1. **Prepare your dataset** – export your Edge Impulse project data and update `data_path` in the notebook.
-2. **Configure labels** – set `labels` to match your gesture classes.
-3. **Set window parameters** – match `window_size_ms` and `window_stride_ms` to your Edge Impulse project settings.
-4. **Run Lab 2** – train and quantize the model; `.tflite` files will be saved locally.
-5. **Run Lab 3** – generate the C++ library and flash the Arduino sketch.
-
----
-
 ## Outputs
 
 | File | Description |
@@ -102,7 +92,3 @@ pip install tensorflow>=2.3 matplotlib seaborn cbor2 scikit-learn pandas numpy
 - [Edge Impulse](https://edgeimpulse.com/)
 
 ---
-
-## Course Context
-
-This notebook was developed as part of a university TinyML course (WS 24/25) at [ds-kiel](https://github.com/ds-kiel/TinyML-Labs). It is intended for educational purposes.
